@@ -18,6 +18,8 @@ import javafx.util.Duration;
 public class Main extends Application {
 
     private int sekunder = 0;
+
+
     private int minuter = 0;
     private int timmar = 0;
     private Timeline timeline;
